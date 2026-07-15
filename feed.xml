@@ -2,11 +2,12 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <atom:link href="https://helloyossy.github.io/standfm-spotify-bridge/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:new-feed-url>https://anchor.fm/s/114f333b4/podcast/rss</itunes:new-feed-url>
     <title>よっしーの香りで世界が優しくなるラジオ</title>
     <description>よっしーの香りで世界が優しくなるラジオ</description>
     <link>https://stand.fm/channels/61f79d5b299c4d500524d8aa</link>
     <generator>Temporary MP3 bridge for Spotify migration</generator>
-    <lastBuildDate>Wed, 15 Jul 2026 13:27:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 15 Jul 2026 13:43:23 GMT</lastBuildDate>
     <author>よっしー名古屋</author>
     <language>ja</language>
     <itunes:author>よっしー名古屋</itunes:author>
